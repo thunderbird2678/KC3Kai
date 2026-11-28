@@ -1,5 +1,6 @@
 {
 	"manifest_version": 2,
+	"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0ZI2ZUbHU+UKupiBrHMaNRW/+UlotAn5G3EnQurBo32n48mIKEoxE2fCtLM6QLaAEbEFwDGu9+w4mz2wjo6Pcmyonv9OU7oDbNl8ubgnNHkdOjm3D8A6idYR/PSS7VzbvOr5FMX4y4u6Efh2FYa1VrqfU53t+A+y1rC/yKP9Amg9VHewruzIsrnlOl/um+kawtYWYXuJ5Wp2nY4Zhoou8TBp34OB+unWeP0EI9i59C0Bbl5xej+EesPYFlvIu+U89dVdNg/POFElL0C1pCrcBIG0NOW7PkB0dFL5MrDWXzlZ8nz8T7hPyd5fHJaoffC9htp31pRjC4hCes9JQ+C7uwIDAQAB",
 	"name": "KC3改 Development",
 	"short_name": "KC3改",
 	"description": "Kantai Collection Game Viewer and Helper",
